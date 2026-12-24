@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEW YEAR SHOP | Christmas Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <a href="#" class="logo">🎄 NEW YEAR <span>SHOP</span></a>
+
+        <div class="nav-links">
+            <a href="#home">Bosh sahifa</a>
+            <a href="#products">Mahsulotlar</a>
+            <a href="#footer">Biz haqimizda</a>
+        </div>
+
+        <a href="#cart" class="cart-link">
+            🛒 Savat <span id="cart-count">0</span>
+        </a>
+    </nav>
+
+    <!-- HEADER -->
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">✨ MAGIC OF CHRISTMAS ✨</p>
+            <h1>Yangi yil<br><span>Mo‘jizalari!</span></h1>
+            <p class="hero-description">
+                Yangi yil kayfiyatini biz bilan his qiling!
+                Eng chiroyli sovg‘alar va bayram bezaklari sizni kutmoqda.
+            </p>
+            <a href="#products" class="hero-btn">Xarid qilish →</a>
+        </div>
+
+        <div class="hero-decoration">🎁</div>
+        <div class="snow snow1">❄</div>
+        <div class="snow snow2">❄</div>
+        <div class="snow snow3">✦</div>
+    </header>
+
+    <!-- BENEFITS -->
+    <section class="benefits">
+        <div>🎁 <span>Chiroyli sovg‘alar</span></div>
+        <div>🚚 <span>Tez yetkazib berish</span></div>
+        <div>⭐ <span>Sifatli mahsulotlar</span></div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <main class="products-section" id="products">
+        <div class="section-heading">
+            <p class="subtitle">OUR COLLECTION</p>
+            <h2>Bayram mahsulotlari</h2>
+            <p>Yangi yil uchun eng sara mahsulotlar</p>
+        </div>
+
+        <div class="search-box">
+            <span>🔍</span>
+            <input type="text" id="search-input" placeholder="Mahsulot qidirish...">
+        </div>
+
+        <div class="category-buttons">
+            <button class="category-btn active" data-category="Barchasi">Barchasi</button>
+            <button class="category-btn" data-category="Bezaklar">Bezaklar</button>
+            <button class="category-btn" data-category="Sovg'alar">Sovg'alar</button>
+            <button class="category-btn" data-category="Chiroqlar">Chiroqlar</button>
+            <button class="category-btn" data-category="O'yinchoqlar">O'yinchoqlar</button>
+        </div>
+
+        <div id="product-list" class="product-grid"></div>
+    </main>
+
+    <!-- CART -->
+    <section class="cart-section" id="cart">
+        <div class="section-heading">
+            <p class="subtitle">YOUR SHOPPING BAG</p>
+            <h2>Mening savatim 🛒</h2>
+        </div>
+
+        <div id="cart-items" class="cart-items">
+            <p class="empty-cart">Savat hozircha bo‘sh 🎁</p>
+        </div>
+
+        <div class="cart-summary">
+            <h3>Umumiy summa:</h3>
+            <p id="total-price">0 so‘m</p>
+        </div>
+
+        <button id="clear-cart" class="clear-btn">Savatni tozalash</button>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+        <div class="footer-content">
+            <div>
+                <h2>🎄 NEW YEAR SHOP</h2>
+                <p>Yangi yil mo‘jizalari shu yerdan boshlanadi!</p>
+            </div>
+
+            <div>
+                <h3>Bo‘limlar</h3>
+                <a href="#home">Bosh sahifa</a>
+                <a href="#products">Mahsulotlar</a>
+                <a href="#cart">Savat</a>
+            </div>
+
+            <div>
+                <h3>Biz bilan aloqa</h3>
+                <p>📧 newyearshop@gmail.com</p>
+                <p>📞 +998 90 123 45 67</p>
+                <p>📍 Toshkent, O‘zbekiston</p>
+            </div>
+        </div>
+
+        <div class="copyright">
+            © 2026 NEW YEAR SHOP. Barcha huquqlar himoyalangan.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
